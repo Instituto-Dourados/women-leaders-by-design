@@ -1,0 +1,1700 @@
+---
+title: "How temporary overrepresentation of women leaders could reduce chauvinism in the workplace"
+author:
+  - name: Mariana Barreto Alcantara
+    affiliations:
+      - name: Instituto Dourados
+      - name: University of California, Berkeley
+  - name: Gabriel Granato
+    affiliations:
+      - name: Instituto Dourados
+      - name: University of California, Berkeley
+  - name: Laís Albuquerque de Oliveira
+    affiliations:
+      - name: Instituto Dourados
+      - name: Universidade Federal de Grande Dourados
+  - name: Ana Carolina Machado
+    affiliations:
+      - name: Instituto Dourados
+      - name: Universidade Federal de Grande Dourados
+  - name: Izabela Mauricio de Rezende
+    affiliations:
+      - name: Instituto Dourados
+      - name: Stanford Medicine
+  - name: Matthew A. Turner
+    affiliations:
+      - name: Instituto Dourados
+      - name: Department of Environmental Social Science, Stanford Doerr School of Sustainability
+    corresponding: true
+format:
+  pdf:
+    colorlinks: true
+bibliography: references.bib
+abstract: |
+  Despite gains in the representation of women in leadership,
+  high-achieving women continue to face numerous obstacles
+  that disincentivize the pursuit of leadership positions.
+  We develop a mathematical model of the cultural coevolution
+  of leadership strategies and chauvinism costs to investigate
+  whether temporary overrepresentation of women in leadership
+  could produce lasting changes in workplace behavior.
+  We hypothesize that milder forms of chauvinism require
+  smaller and shorter departures from proportional gender
+  representation in leadership. We additionally investigate
+  the stability of low-chauvinism populations following the
+  restoration of proportional representation and the
+  conditions under which chauvinism could subsequently
+  invade a population. Empirical deviations from the
+  predictions of the model could inform both present
+  organizational interventions and future research on
+  the cultural evolution of workplace behavior.
+---
+
+# Introduction
+
+1. **The persistence of chauvinism.**
+   Despite gains in the representation of women in leadership,
+   high-achieving women continue to face numerous obstacles
+   that disincentivize the pursuit of leadership positions
+   [@OConnor2019Origins]. Introduce the problem of persistent gender
+   asymmetries in leadership despite institutional and
+   cultural changes.
+
+2. **This work advances our understanding of how leadership strategies evolve culturally, and how we can use that to plan leadership strategies.**
+   For instance, @Turner2023
+   Introduce leadership and follower roles as culturally
+   transmitted strategies. Discuss how individuals learn
+   which roles to occupy through observation of the
+   experiences and outcomes of others.
+
+3. **The cultural evolution of chauvinism.**
+   Introduce chauvinism as a culturally transmitted trait
+   that imposes costs on individuals participating in
+   interactions in which women lead. Explain how leadership
+   arrangements and chauvinism costs may coevolve.
+
+4. **Temporary overrepresentation as an intervention.**
+   Introduce the possibility that temporary overrepresentation
+   of women in leadership could alter the cultural evolutionary
+   dynamics that sustain chauvinism. Distinguish temporary
+   interventions from permanent departures from proportional
+   gender representation.
+
+5. **Overview of the present study.**
+   Introduce the mathematical model and the three principal
+   analyses: minimum intervention, stability following
+   restoration of proportional representation, and invasion
+   conditions for chauvinism.
+
+# Model
+
+1. **Population and interaction structure.**
+   Introduce a large, well-mixed population in which
+   individuals participate in mixed-gender dyadic
+   interactions involving complementary leadership and
+   follower roles. Motivate the interaction structure
+   using O'Connor's partner-dance game.
+
+2. **Leadership strategies and chauvinism costs.**
+   Define the two culturally transmitted traits and
+   introduce the payoff structure. Explain the costs
+   associated with women leading and men following
+   in a population characterized by chauvinism.
+
+3. **Payoff-biased cultural learning.**
+   Describe the individual-level learning mechanism
+   through which individuals adopt the cultural traits
+   of more successful peers. Emphasize that individuals
+   need not possess information about population-level
+   statistics.
+
+4. **Stochastic cultural exploration.**
+   Introduce independent, unbiased exploration of
+   chauvinism costs. Motivate multiplicative diffusion
+   as a mechanism that generates cultural variation
+   while preserving nonnegativity.
+
+5. **Cultural coevolution.**
+   Present the coupled population-level dynamics.
+   Explain the reciprocal relationship between
+   leadership representation and chauvinism costs.
+   Refer readers to Appendix A for the complete
+   mathematical derivation.
+
+# Analysis
+
+1. **Overview of results.**
+   Summarize the principal findings concerning temporary
+   overrepresentation, stability under proportional
+   representation, and the invasion of chauvinism.
+
+2. **Minimum intervention.**
+   Investigate the minimum magnitude of
+   temporary overrepresentation required to produce
+   lasting reductions in chauvinism following the
+   restoration of proportional gender representation
+   in leadership.
+
+3. **Relationship between initial chauvinism and intervention.**
+   Present graphical results illustrating the relationship
+   between initial chauvinism costs, intervention duration,
+   and the required degree of overrepresentation.
+   Evaluate the hypothesis that milder forms of chauvinism
+   require smaller and shorter interventions.
+
+4. **Stability under proportional gender representation.**
+   Investigate whether populations characterized by
+   negligible or absent chauvinism remain in that state
+   following the restoration of proportional gender
+   representation in leadership.
+
+5. **Invasion conditions for chauvinism.**
+   Investigate the conditions under which chauvinism
+   could invade a population previously characterized
+   by low or absent chauvinism. Consider whether
+   deviations from the model's predictions could provide
+   useful indicators for organizational monitoring.
+
+# Discussion
+
+1. **Summary and interpretation of findings.**
+   Explain the principal findings in terms of the
+   cultural coevolution of leadership strategies
+   and chauvinism costs. Distinguish the theoretical
+   predictions of the model from established
+   empirical findings.
+
+2. **Implications for women.**
+   Discuss the costs experienced by women in workplaces
+   characterized by chauvinism, including the costs
+   associated with pursuing and occupying leadership
+   positions.
+
+3. **Implications for men.**
+   Discuss the costs experienced by men in workplaces
+   characterized by chauvinism, including constraints
+   on their ability to occupy follower roles and
+   participate productively in organizations led
+   by women.
+
+4. **Open empirical and theoretical questions.**
+   Discuss the limitations of mixed-gender dyadic
+   interactions, the assumption of complementary
+   leadership roles, and the independence approximation.
+   Consider extensions involving same-gender interactions,
+   larger teams, nonbinary gender identities, and
+   renewed overrepresentation of men in leadership.
+   Discuss how empirical deviations from theoretical
+   predictions could inform present organizational
+   action and future research.
+
+5. **Conclusion.**
+   Return to the possibility that temporary departures
+   from proportional gender representation in leadership
+   could facilitate the emergence of organizational
+   cultures in which proportional representation is
+   sustainable without continuing intervention.
+
+# References
+
+::: {#refs}
+:::
+
+---
+
+# Appendix A: Formalism
+
+## A.1 Population and interaction structure
+
+Consider a large, well-mixed population consisting
+of equal proportions of men and women.
+
+Individuals interact in mixed-gender dyads, with
+one individual occupying the leadership role and
+the other occupying the follower role.
+
+We consider the coevolution of two culturally
+transmitted traits:
+
+1. Leadership strategy: adoption of a leadership
+   or follower role.
+
+2. Chauvinism cost: an internalized social cost
+   associated with women leading and men following.
+
+The cultural evolutionary process consists of
+repeated interactions, payoff-biased cultural
+learning, and stochastic cultural exploration.
+
+Although the population is well mixed, individuals
+do not have access to population-level statistics.
+
+Instead, individuals learn through comparisons
+with randomly sampled peers.
+
+Population-level dynamics emerge from the
+aggregation of individual-level learning events.
+
+## A.2 Evolution of leadership strategies
+
+We begin by considering the evolution of
+leadership strategies while holding the cost
+of chauvinism fixed.
+
+Let $w(t;c)$ denote the proportion of women
+leaders at time $t$, conditional on a fixed
+chauvinism cost $c$.
+
+Correspondingly, let
+
+$$
+m(t;c)=1-w(t;c)
+$$
+
+denote the proportion of men leaders.
+
+Because every dyad consists of one man and
+one woman and contains exactly one leader,
+$w$ also represents the proportion of dyads
+in which women lead.
+
+### A.2.1 Payoff structure
+
+When a man leads and a woman follows, each
+individual receives a reference payoff of one.
+
+When a woman leads and a man follows, their
+combined payoff is reduced by the cost of
+chauvinism, $c$.
+
+For simplicity, we assume that each individual
+bears half of this cost.
+
+| Leadership arrangement | Woman's payoff | Man's payoff |
+|:-----------------------|:--------------:|:------------:|
+| Man leads, woman follows | $1$ | $1$ |
+| Woman leads, man follows | $1-c/2$ | $1-c/2$ |
+
+We assume that chauvinism costs are nonnegative
+but unbounded above:
+
+$$
+c\in[0,\infty).
+$$
+
+Consequently, individual payoffs may be negative.
+
+We impose no arbitrary upper bound on the
+severity of chauvinism.
+
+### A.2.2 Pairwise cultural learning
+
+Let $\gamma>0$ denote the cultural learning
+rate.
+
+An individual $i$ randomly samples another
+individual $j$ and adopts the cultural trait
+of individual $j$ at a rate proportional to
+the positive difference between their payoffs:
+
+$$
+r_{i\leftarrow j}
+=
+\gamma\max(0,\pi_j-\pi_i).
+$$
+
+For the evolution of leadership strategies,
+comparisons are made between individuals of
+the same gender.
+
+This formulation requires no knowledge of
+the mean payoff of the population.
+
+Because payoff differences are potentially
+unbounded, we formulate cultural learning
+in terms of continuous-time transition rates
+rather than discrete-time adoption probabilities.
+
+A transition rate is not a probability and
+therefore need not be bounded by one.
+
+For a sufficiently small time interval
+$\Delta t$, the probability of adoption,
+conditional on sampling individual $j$, is
+approximately
+
+$$
+P(i\leftarrow j)
+=
+r_{i\leftarrow j}\Delta t
++
+o(\Delta t).
+$$
+
+### A.2.3 Derivation of leadership strategy dynamics
+
+For women, the payoffs associated with
+leadership and follower roles are
+
+$$
+\pi_L=1-\frac{c}{2}
+$$
+
+and
+
+$$
+\pi_F=1.
+$$
+
+The population-level transition rate from
+follower to leader is
+
+$$
+R_{F\to L}
+=
+\gamma(1-w)w
+\max(0,\pi_L-\pi_F).
+$$
+
+The factor $(1-w)$ represents the proportion
+of women occupying follower roles, and $w$
+represents the probability that a randomly
+sampled woman occupies a leadership role.
+
+The reverse transition rate is
+
+$$
+R_{L\to F}
+=
+\gamma w(1-w)
+\max(0,\pi_F-\pi_L).
+$$
+
+The net change in the proportion of women
+leaders is therefore
+
+$$
+\frac{\partial w}{\partial t}
+=
+R_{F\to L}-R_{L\to F}.
+$$
+
+Using the identity
+
+$$
+\max(0,x)-\max(0,-x)=x,
+$$
+
+we obtain
+
+$$
+\frac{\partial w}{\partial t}
+=
+\gamma w(1-w)(\pi_L-\pi_F).
+$$
+
+Substituting the payoffs gives
+
+$$
+\boxed{
+\frac{\partial w}{\partial t}
+=
+-\frac{\gamma c}{2}w(1-w).
+}
+$$
+
+Correspondingly,
+
+$$
+\boxed{
+\frac{\partial m}{\partial t}
+=
+\frac{\gamma c}{2}m(1-m).
+}
+$$
+
+These dynamics preserve the constraint
+
+$$
+w+m=1.
+$$
+
+The two equations describe the same
+population-level transition process from
+complementary perspectives, rather than
+two independent processes.
+
+Thus, in the presence of a positive cost
+of chauvinism, payoff-biased cultural
+learning favors leadership arrangements
+in which men lead and women follow.
+
+We assume that complementary leadership
+arrangements are maintained through
+reorganization of dyads or reassignment
+of roles.
+
+We do not presently model interactions
+in which both individuals attempt to
+occupy the same role.
+
+The precise individual-level mechanism
+maintaining complementarity remains to
+be specified.
+
+## A.3 Evolution of chauvinism costs
+
+We now relax the assumption that chauvinism
+costs are fixed and homogeneous throughout
+the population.
+
+Let $c_i$ denote the chauvinism cost held
+by individual $i$.
+
+Let $f(c,t)$ denote the probability density
+of chauvinism costs in the population at
+time $t$, such that
+
+$$
+\int_0^\infty f(c,t)\,dc=1.
+$$
+
+The population mean chauvinism cost is
+
+$$
+\bar c(t)
+=
+\int_0^\infty c f(c,t)\,dc.
+$$
+
+The population variance is
+
+$$
+V(t)
+=
+\int_0^\infty
+(c-\bar c(t))^2f(c,t)\,dc.
+$$
+
+We assume that the initial distribution
+has finite first and second moments.
+
+### A.3.1 Expected individual payoffs
+
+As a simplifying assumption, we represent
+the expected payoff associated with an
+individual chauvinism cost $c$ as
+
+$$
+\pi(c,t)=1-\frac{w(t)c}{2}.
+$$
+
+This assumes that individuals experience
+the cost associated with their own
+internalized chauvinism when participating
+in interactions in which women lead.
+
+For a mixed-gender dyad consisting of
+individuals $i$ and $j$, the individual
+payoffs when a woman leads are therefore
+
+$$
+\pi_i=1-\frac{c_i}{2}
+$$
+
+and
+
+$$
+\pi_j=1-\frac{c_j}{2}.
+$$
+
+The combined cost borne by the dyad is
+
+$$
+\frac{c_i+c_j}{2}.
+$$
+
+When chauvinism costs are homogeneous,
+such that $c_i=c_j=c$, this reduces to
+the original payoff structure.
+
+The expected-payoff formulation additionally
+assumes independence between individual
+chauvinism costs and leadership arrangements.
+
+Specifically, the probability of participating
+in an interaction in which a woman leads is
+assumed to be $w(t)$, independently of an
+individual's chauvinism cost.
+
+This is a mean-field closure approximation.
+
+We do not assume that statistical independence
+necessarily emerges from the underlying
+individual-level cultural evolutionary process.
+
+The population mean payoff is
+
+$$
+\bar\pi(t)
+=
+\int_0^\infty
+\pi(c,t)f(c,t)\,dc,
+$$
+
+which simplifies to
+
+$$
+\bar\pi(t)
+=
+1-\frac{w(t)\bar c(t)}{2}.
+$$
+
+### A.3.2 Pairwise cultural learning
+
+We apply the same payoff-biased cultural
+learning mechanism used to describe the
+evolution of leadership strategies.
+
+An individual holding chauvinism cost $c$
+randomly samples another individual holding
+chauvinism cost $c'$.
+
+The rate at which the former adopts the
+chauvinism cost of the latter is
+
+$$
+r(c\to c')
+=
+\gamma\max(0,\pi(c')-\pi(c)).
+$$
+
+Substituting the expected payoffs gives
+
+$$
+r(c\to c')
+=
+\frac{\gamma w}{2}
+\max(0,c-c').
+$$
+
+We use the same cultural learning rate
+$\gamma$ for both culturally transmitted
+traits.
+
+This is a simplifying assumption rather
+than a requirement of the mathematical
+framework.
+
+Under this formulation, individuals compare
+expected payoffs associated with cultural
+traits rather than single realized interaction
+payoffs.
+
+### A.3.3 Derivation of population-level dynamics
+
+The change in the density of individuals
+holding chauvinism cost $c$ is given by
+the difference between the rates of
+adoption and abandonment of that cost:
+
+$$
+\frac{\partial f(c,t)}{\partial t}
+=
+f(c,t)
+\int_0^\infty
+f(c',t)
+\left[
+r(c'\to c)-r(c\to c')
+\right]dc'.
+$$
+
+Substituting the transition rates,
+
+$$
+\begin{aligned}
+\frac{\partial f(c,t)}{\partial t}
+&=
+\frac{\gamma w}{2}f(c,t)
+\\
+&\quad\times
+\int_0^\infty
+f(c',t)
+\left[
+\max(0,c'-c)
+-
+\max(0,c-c')
+\right]dc'.
+\end{aligned}
+$$
+
+Using the identity
+
+$$
+\max(0,x)-\max(0,-x)=x,
+$$
+
+we obtain
+
+$$
+\frac{\partial f(c,t)}{\partial t}
+=
+\frac{\gamma w}{2}f(c,t)
+\int_0^\infty
+(c'-c)f(c',t)\,dc'.
+$$
+
+Consequently,
+
+$$
+\boxed{
+\frac{\partial f}{\partial t}
+=
+\frac{\gamma w}{2}
+f(c,t)(\bar c(t)-c).
+}
+$$
+
+Although the population mean appears in
+this equation, individuals do not need
+to observe it.
+
+It emerges mathematically from the
+aggregation of pairwise cultural
+learning events.
+
+### A.3.4 Evolution of the mean chauvinism cost
+
+Taking the first moment of the distribution,
+
+$$
+\frac{d\bar c}{dt}
+=
+\int_0^\infty
+c\frac{\partial f}{\partial t}\,dc.
+$$
+
+Substituting the cultural learning dynamics,
+
+$$
+\frac{d\bar c}{dt}
+=
+\frac{\gamma w}{2}
+\int_0^\infty
+c(\bar c-c)f(c,t)\,dc.
+$$
+
+Expanding,
+
+$$
+\frac{d\bar c}{dt}
+=
+\frac{\gamma w}{2}
+\left(
+\bar c^2-\mathbb E_t[c^2]
+\right).
+$$
+
+Using the definition of variance,
+
+$$
+V(t)=\mathbb E_t[c^2]-\bar c^2,
+$$
+
+we obtain
+
+$$
+\boxed{
+\frac{d\bar c}{dt}
+=
+-\frac{\gamma w}{2}V(t).
+}
+$$
+
+The rate at which payoff-biased cultural
+learning reduces the mean chauvinism cost
+is proportional to both the representation
+of women in leadership and the variance
+in chauvinism costs.
+
+If all individuals hold identical
+chauvinism costs, then $V=0$ and
+payoff-biased cultural learning cannot
+alter the population mean.
+
+### A.3.5 Evolution of the distribution
+
+In the absence of stochastic exploration,
+the distribution of chauvinism costs admits
+an explicit representation.
+
+Define
+
+$$
+A(t)=\frac{\gamma}{2}\int_0^t w(s)\,ds.
+$$
+
+Given an initial distribution $f_0(c)$,
+
+$$
+\boxed{
+f(c,t)
+=
+\frac{
+f_0(c)e^{-cA(t)}
+}{
+\displaystyle
+\int_0^\infty f_0(x)e^{-xA(t)}\,dx
+}.
+}
+$$
+
+Payoff-biased cultural learning therefore
+exponentially reweights the initial
+distribution toward lower chauvinism costs.
+
+However, imitation alone cannot generate
+chauvinism costs outside the support of
+the initial distribution.
+
+To allow individuals to develop novel
+cultural traits, we introduce stochastic
+exploration.
+
+## A.4 Stochastic cultural exploration
+
+### A.4.1 Individual-level exploration
+
+In addition to learning from other
+individuals, individuals independently
+explore modifications of their own
+chauvinism costs.
+
+Let $\mu>0$ denote the frequency of
+exploration events.
+
+Specifically, $\mu$ represents the
+expected number of exploration events
+per individual per unit time.
+
+Exploration events occur according to
+independent Poisson processes with
+rate $\mu$.
+
+Because $\mu$ is a continuous-time
+event rate rather than a probability,
+it need not be bounded by one.
+
+For a sufficiently small time interval
+$\Delta t$,
+
+$$
+P(\text{one exploration event})
+=
+\mu\Delta t+o(\Delta t).
+$$
+
+Let $\epsilon\in(0,1)$ denote the
+proportional magnitude of an exploration
+step.
+
+At an exploration event, individual $i$
+modifies their chauvinism cost according to
+
+$$
+c_i'=
+\begin{cases}
+c_i(1+\epsilon),
+& \text{with probability }1/2,\\
+c_i(1-\epsilon),
+& \text{with probability }1/2.
+\end{cases}
+$$
+
+Equivalently,
+
+$$
+\Delta c_i=\pm\epsilon c_i.
+$$
+
+The magnitude of exploration is proportional
+to the individual's current chauvinism cost.
+
+Exploration is unbiased:
+
+$$
+\mathbb E[\Delta c_i\mid c_i]=0.
+$$
+
+However, exploration generates variation:
+
+$$
+\operatorname{Var}(\Delta c_i\mid c_i)
+=
+\epsilon^2c_i^2.
+$$
+
+Because exploration events occur at
+rate $\mu$, the instantaneous variance
+generated through exploration per unit
+time is
+
+$$
+\mu\epsilon^2c_i^2.
+$$
+
+### A.4.2 Population-level jump process
+
+Before taking the diffusion limit, the
+population-level dynamics associated
+with exploration can be represented as
+
+$$
+\begin{aligned}
+\left.
+\frac{\partial f(c,t)}{\partial t}
+\right|_{\mathrm{exploration}}
+&=
+\frac{\mu}{2(1+\epsilon)}
+f\left(\frac{c}{1+\epsilon},t\right)
+\\
+&\quad+
+\frac{\mu}{2(1-\epsilon)}
+f\left(\frac{c}{1-\epsilon},t\right)
+\\
+&\quad-\mu f(c,t).
+\end{aligned}
+$$
+
+The first two terms describe individuals
+entering the density at cost $c$ through
+upward and downward exploration steps.
+
+The final term describes individuals
+leaving the density at cost $c$ through
+exploration.
+
+The factors $(1+\epsilon)^{-1}$ and
+$(1-\epsilon)^{-1}$ are Jacobian factors
+associated with the corresponding
+transformations of the probability density.
+
+### A.4.3 Diffusion limit
+
+To simplify the model, we take the
+diffusion limit of the discrete exploration
+process.
+
+Specifically, we consider the limit
+
+$$
+\mu\to\infty,
+\qquad
+\epsilon\to0,
+$$
+
+while holding constant
+
+$$
+\boxed{
+D=\mu\epsilon^2.
+}
+$$
+
+We refer to $D$ as the diffusion intensity.
+
+The limit represents increasingly frequent
+exploration events of increasingly small
+proportional magnitude.
+
+Although the frequency of exploration
+events approaches infinity, the variance
+generated per unit time remains finite.
+
+The diffusion intensity combines the
+frequency and proportional magnitude
+of exploration into a single parameter.
+
+It is linear in exploration frequency
+because the infinitesimal variance
+contributions of independent exploration
+events are additive.
+
+It is quadratic in exploration magnitude
+because variance is the expected squared
+deviation from the mean.
+
+The instantaneous variance rate remains
+state-dependent:
+
+$$
+\mu\epsilon^2c_i^2
+=
+Dc_i^2.
+$$
+
+Thus, although $D$ is constant, individuals
+holding larger chauvinism costs generate
+greater absolute variation through
+exploration.
+
+An equivalent diffusion limit could be
+obtained using a discrete-time process
+in which exploration occurs at every
+time step of duration $\Delta t$.
+
+In that formulation,
+
+$$
+D=\frac{\epsilon^2}{\Delta t}
+$$
+
+is held constant as
+
+$$
+\Delta t\to0,
+\qquad
+\epsilon\to0.
+$$
+
+We retain the continuous-time event
+frequency formulation for consistency
+with the cultural learning process.
+
+### A.4.4 Individual-level stochastic dynamics
+
+In the diffusion limit, the exploration
+process is described by the Itô stochastic
+differential equation
+
+$$
+\boxed{
+dc_i=\sqrt{D}\,c_i\,dB_i,
+}
+$$
+
+where $B_i$ denotes an independent standard
+Brownian motion associated with individual $i$.
+
+This is a multiplicative diffusion process.
+
+The exploration process has no directional
+drift.
+
+Its conditional infinitesimal moments are
+
+$$
+\mathbb E[dc_i\mid c_i]=0
+$$
+
+and
+
+$$
+\mathbb E[(dc_i)^2\mid c_i]
+=
+Dc_i^2\,dt.
+$$
+
+The coefficient $\sqrt D c_i$ represents
+the instantaneous diffusion coefficient
+of the individual-level stochastic process.
+
+Its square, $Dc_i^2$, represents the
+instantaneous variance rate.
+
+### A.4.5 Nonnegativity and the absorbing state
+
+Multiplicative diffusion preserves the
+nonnegativity of chauvinism costs.
+
+For an individual with initial cost
+$c_i(0)>0$, the exploration process
+in the absence of cultural learning
+admits the solution
+
+$$
+c_i(t)
+=
+c_i(0)
+\exp\left(
+\sqrt D B_i(t)-\frac{D}{2}t
+\right).
+$$
+
+Consequently, an initially positive
+chauvinism cost remains positive at
+every finite time, although it can
+become arbitrarily small.
+
+For an individual with $c_i=0$,
+
+$$
+dc_i=0.
+$$
+
+Zero is therefore absorbing under
+independent exploration.
+
+This assumption is psychologically
+motivated: we hypothesize that individuals
+who have fully abandoned chauvinistic
+attitudes are unlikely to independently
+develop such attitudes anew through
+stochastic exploration alone.
+
+The absorbing state is a mathematical
+idealization of this hypothesis.
+
+Whether individuals with zero chauvinism
+cost can acquire positive costs through
+cultural transmission depends on the
+payoff structure and learning mechanism.
+
+Under the present expected-payoff
+formulation, individuals holding zero
+chauvinism cost cannot improve their
+payoff by adopting a positive cost.
+
+Consequently, zero is also absorbing
+under the present payoff-biased cultural
+learning mechanism.
+
+### A.4.6 Population-level diffusion
+
+The Fokker-Planck equation corresponding
+to the individual-level exploration
+process is
+
+$$
+\boxed{
+\left.
+\frac{\partial f}{\partial t}
+\right|_{\mathrm{exploration}}
+=
+\frac{D}{2}
+\frac{\partial^2}{\partial c^2}
+\left(c^2f(c,t)\right).
+}
+$$
+
+In general, an Itô stochastic differential
+equation of the form
+
+$$
+dc=a(c,t)\,dt+b(c,t)\,dB
+$$
+
+has the corresponding Fokker-Planck equation
+
+$$
+\frac{\partial f}{\partial t}
+=
+-\frac{\partial}{\partial c}(af)
++
+\frac{1}{2}
+\frac{\partial^2}{\partial c^2}(b^2f).
+$$
+
+In the present model,
+
+$$
+a(c,t)=0
+$$
+
+and
+
+$$
+b(c,t)=\sqrt D c.
+$$
+
+Therefore,
+
+$$
+b^2(c,t)=Dc^2.
+$$
+
+The factor $c^2$ appears inside the
+derivative because the instantaneous
+variance rate depends on the current
+chauvinism cost.
+
+This distinguishes multiplicative
+diffusion from additive diffusion.
+
+We assume appropriate boundary behavior
+at zero and infinity to conserve total
+probability.
+
+A population concentrated exactly at
+zero is represented by a point mass
+rather than an ordinary probability
+density.
+
+## A.5 Coupled cultural evolutionary dynamics
+
+We now combine payoff-biased cultural
+learning and stochastic cultural exploration.
+
+Under the simplifying assumption of
+independence between leadership strategies
+and individual chauvinism costs, the
+coupled system is
+
+$$
+\boxed{
+\begin{aligned}
+\frac{dw}{dt}
+&=
+-\frac{\gamma}{2}
+\bar c(t)w(t)(1-w(t)),
+\\[10pt]
+\frac{\partial f}{\partial t}
+&=
+\frac{\gamma}{2}
+w(t)f(c,t)(\bar c(t)-c)
+\\
+&\quad+
+\frac{D}{2}
+\frac{\partial^2}{\partial c^2}
+\left(c^2f(c,t)\right).
+\end{aligned}
+}
+$$
+
+where
+
+$$
+\bar c(t)
+=
+\int_0^\infty c f(c,t)\,dc.
+$$
+
+The model has two rate parameters:
+
+| Parameter | Interpretation |
+|:----------|:---------------|
+| $\gamma$ | Cultural learning rate |
+| $D$ | Diffusion intensity |
+
+Both parameters have units of inverse
+time, assuming dimensionless payoffs
+and chauvinism costs.
+
+The initial conditions consist of the
+initial representation of women in
+leadership,
+
+$$
+w(0)=w_0,
+$$
+
+and the initial distribution of
+chauvinism costs,
+
+$$
+f(c,0)=f_0(c).
+$$
+
+### A.5.1 Evolution of the mean
+
+Since stochastic exploration is unbiased,
+it does not directly alter the population
+mean chauvinism cost.
+
+Subject to appropriate moment and boundary
+conditions,
+
+$$
+\begin{aligned}
+\frac{d\bar c}{dt}
+&=
+\frac{\gamma w}{2}
+\int_0^\infty
+c(\bar c-c)f(c,t)\,dc
+\\
+&\quad+
+\frac{D}{2}
+\int_0^\infty
+c\frac{\partial^2}{\partial c^2}
+(c^2f(c,t))\,dc.
+\end{aligned}
+$$
+
+Integration by parts yields
+
+$$
+\int_0^\infty
+c\frac{\partial^2}{\partial c^2}
+(c^2f(c,t))\,dc
+=
+0,
+$$
+
+assuming the relevant boundary terms
+vanish.
+
+Consequently,
+
+$$
+\boxed{
+\frac{d\bar c}{dt}
+=
+-\frac{\gamma}{2}w(t)V(t).
+}
+$$
+
+Although diffusion does not directly
+alter the population mean, it can
+indirectly influence its evolution
+by generating variation upon which
+payoff-biased cultural learning acts.
+
+### A.5.2 Evolution of the variance
+
+Let $M_3(t)$ denote the third central
+moment of the distribution:
+
+$$
+M_3(t)
+=
+\int_0^\infty
+(c-\bar c(t))^3f(c,t)\,dc.
+$$
+
+The second raw moment evolves according to
+
+$$
+\begin{aligned}
+\frac{d}{dt}\mathbb E_t[c^2]
+&=
+\frac{\gamma w}{2}
+\left(
+\bar c\mathbb E_t[c^2]
+-
+\mathbb E_t[c^3]
+\right)
+\\
+&\quad+
+D\mathbb E_t[c^2].
+\end{aligned}
+$$
+
+Since
+
+$$
+V(t)=\mathbb E_t[c^2]-\bar c^2,
+$$
+
+we have
+
+$$
+\frac{dV}{dt}
+=
+\frac{d}{dt}\mathbb E_t[c^2]
+-
+2\bar c\frac{d\bar c}{dt}.
+$$
+
+Substituting the moment dynamics and
+expressing the result in terms of
+central moments gives
+
+$$
+\boxed{
+\frac{dV}{dt}
+=
+D(V+\bar c^2)
+-
+\frac{\gamma}{2}wM_3.
+}
+$$
+
+This equation assumes a finite third
+moment and appropriate boundary behavior.
+
+Stochastic exploration generates variation
+even in a population initially homogeneous
+in positive chauvinism costs.
+
+Payoff-biased cultural learning acts upon
+this variation.
+
+The contribution of cultural learning
+to the evolution of variance depends
+on the third central moment of the
+distribution.
+
+### A.5.3 Cultural coevolution
+
+The coupled dynamics describe two
+interacting cultural evolutionary
+processes:
+
+1. Chauvinism costs generate selection
+   against leadership arrangements in
+   which women lead.
+
+2. Leadership arrangements in which
+   women lead generate selection against
+   chauvinism costs.
+
+Stochastic exploration continuously
+generates variation upon which cultural
+learning can act whenever positive
+chauvinism costs remain present.
+
+The representation of women in leadership
+determines the strength of selection
+against chauvinism costs.
+
+The mean chauvinism cost determines
+the strength of selection against
+women occupying leadership roles.
+
+## A.6 Analysis I: Minimum intervention
+
+To be developed.
+
+Define proportional gender representation
+in leadership as
+
+$$
+w_{\mathrm{prop}}=\frac{1}{2}.
+$$
+
+Let $\delta$ denote the magnitude of
+temporary overrepresentation:
+
+$$
+w_{\mathrm{int}}
+=
+\frac{1}{2}+\delta,
+$$
+
+where
+
+$$
+\delta\in\left[0,\frac{1}{2}\right].
+$$
+
+Let $T$ denote the duration of the
+intervention.
+
+A candidate intervention consists of
+externally maintaining leadership
+representation at
+
+$$
+w(t)=\frac{1}{2}+\delta,
+\qquad
+0\leq t<T,
+$$
+
+and restoring proportional representation
+at the end of the intervention:
+
+$$
+w(T)=\frac{1}{2}.
+$$
+
+Following restoration, leadership
+strategies and chauvinism costs are
+allowed to coevolve according to the
+unconstrained dynamics.
+
+Investigate the relationship between
+the initial distribution of chauvinism
+costs, the magnitude of overrepresentation,
+and intervention duration.
+
+Determine whether there exists a minimum
+intervention that produces lasting
+elimination or practically negligible
+levels of chauvinism.
+
+Distinguish exact elimination from
+asymptotic convergence and operationally
+defined negligible costs.
+
+## A.7 Analysis II: Stability under proportional representation
+
+To be developed.
+
+Investigate the stability of the state
+
+$$
+w=\frac{1}{2},
+\qquad
+\bar c=0.
+$$
+
+Because chauvinism costs are nonnegative,
+a population mean of zero implies that
+all individuals hold zero chauvinism
+cost.
+
+The corresponding probability distribution
+is the Dirac measure
+
+$$
+f=\delta_0.
+$$
+
+Under the present model, this is an
+equilibrium.
+
+However, the existence of an equilibrium
+does not establish its stability under
+perturbations.
+
+Additionally, when chauvinism costs
+are absent, leadership representation
+is selectively neutral rather than
+being actively restored to parity.
+
+Investigate the behavior of the coupled
+system following perturbations in
+leadership representation and the
+distribution of chauvinism costs.
+
+## A.8 Analysis III: Invasion conditions for chauvinism
+
+To be developed.
+
+Investigate the introduction of individuals
+holding positive chauvinism costs into
+a population previously characterized
+by zero or negligible chauvinism costs.
+
+Under the present expected-payoff
+formulation,
+
+$$
+\pi(c,t)-\pi(0,t)
+=
+-\frac{w(t)c}{2}.
+$$
+
+Consequently, positive chauvinism costs
+are selectively disfavored whenever
+women occupy leadership positions.
+
+Moreover,
+
+$$
+\frac{d\bar c}{dt}\leq0
+$$
+
+throughout the unconstrained dynamics.
+
+The present model therefore does not
+contain a mechanism through which
+chauvinism can increase in population
+mean following its introduction.
+
+Investigate the implications of this
+result and identify empirical conditions
+under which deviations from this
+prediction might occur.
+
+Treat such deviations as potential
+indicators for organizational monitoring
+and as motivation for future theoretical
+and empirical research.
+
+---
+
+# Appendix B: Future research
+
+## B.1 Finite populations
+
+Extend the model to finite populations.
+
+Investigate the relationship between
+population size, stochastic cultural
+transmission, and the persistence or
+elimination of chauvinism.
+
+Consider finite-population approaches
+associated with Kimura and Crow.
+
+Distinguish stochastic variation within
+individual cultural traits from stochastic
+changes in population composition.
+
+## B.2 Agent-based modeling
+
+Develop an agent-based implementation
+of the cultural evolutionary process
+using Socmod in Rust.
+
+Represent individual leadership strategies
+and chauvinism costs explicitly.
+
+Implement random pairing, interaction,
+payoff-biased cultural learning, and
+independent stochastic exploration.
+
+Compare agent-based results with the
+predictions of the continuous population
+model.
+
+Evaluate the validity of the independence
+approximation.
+
+## B.3 Alternative interaction structures
+
+Extend the interaction structure to
+include:
+
+- Same-gender dyads.
+- Larger teams.
+- Multiple leadership roles.
+- Nonbinary gender identities.
+- Heterogeneous organizational structures.
+
+Investigate whether the principal
+findings are robust to these extensions.
+
+## B.4 Alternative cultural learning mechanisms
+
+Investigate alternative assumptions
+concerning cultural transmission,
+including:
+
+- Learning from realized rather than
+  expected payoffs.
+- Separate cultural learning rates for
+  leadership strategies and chauvinism costs.
+- Cultural transmission not exclusively
+  determined by payoff differences.
+- Statistical dependence between leadership
+  strategies and chauvinism costs.
+- Alternative stochastic exploration processes.
+
+Evaluate whether these mechanisms produce
+qualitatively different predictions
+concerning intervention, stability,
+and invasion.
+
+## B.5 Empirical research
+
+Investigate methods for estimating
+chauvinism costs, cultural learning
+rates, and diffusion intensity in
+organizational settings.
+
+Develop empirical predictions that
+could be evaluated using longitudinal
+observations of workplace behavior.
+
+Consider empirical applications in
+Brazilian organizational contexts.
+
+Use deviations from theoretical
+predictions to inform both present
+organizational action and future
+model development.
+
+---
+
+# Internal notes
+
+*Not for submission.*
+
+## Authorship
+
+Provisional author order:
+
+1. Mariana Alcantara
+2. Laís
+3. Ana Carolina Machado
+4. Gabriel
+5. Izabela Rezende
+6. Matthew Turner
+
+Izabela Rezende and Matthew Turner
+are co-senior authors.
+
+Matthew Turner is the corresponding author.
+
+Confirm full names, author order,
+affiliations, and contributions before
+submission.
+
+## Research and writing responsibilities
+
+Matthew will develop the initial
+mathematical formalism, conduct the
+initial analyses, and prepare most
+of the initial manuscript draft.
+
+Mariana will participate as the lead
+undergraduate research partner and
+first author.
+
+Her responsibilities will include:
+
+- Developing an understanding of the model.
+- Contributing to the analyses and figures.
+- Developing the narrative of the manuscript.
+- Leading revisions following peer review.
+- Potentially presenting the research.
+
+Additional contributions and responsibilities
+will be established collaboratively.
+
+## Mathematical questions to resolve
+
+1. Specify the individual-level mechanism
+   maintaining complementary leadership
+   arrangements during cultural learning.
+
+2. Evaluate the independence approximation
+   between leadership strategies and
+   chauvinism costs.
+
+3. Determine whether sustained proportional
+   representation alone is sufficient
+   to eliminate chauvinism asymptotically.
+
+4. Determine whether temporary
+   overrepresentation produces a qualitative
+   change in long-term outcomes or merely
+   accelerates the reduction of chauvinism.
+
+5. Establish an operational definition
+   of elimination when initially positive
+   costs cannot reach zero in finite time
+   through multiplicative diffusion.
+
+6. Investigate stability following
+   restoration of proportional representation.
+
+7. Investigate whether invasion requires
+   mechanisms absent from the baseline model.
+
+8. Develop numerical methods for solving
+   the coupled ordinary and partial
+   differential equations.
+
+9. Verify the mathematical derivations
+   and identify appropriate references
+   for cultural learning, evolutionary
+   dynamics, and stochastic processes.
+
+## Manuscript development
+
+The abstract and narrative outline
+currently describe research objectives
+and anticipated findings.
+
+Revise them following completion of
+the mathematical and numerical analyses.
+
+Do not introduce additional mechanisms
+solely to obtain anticipated results.
+
+The baseline model should first be
+analyzed on its own terms.
+
