@@ -1,0 +1,78 @@
+%%%
+%%% Annual Cognitive Science Conference
+%%% Sample LaTeX Paper -- Proceedings Format
+%%%
+
+% Original : Ashwin Ram (ashwin@cc.gatech.edu)       04/01/1994
+% Modified : Johanna Moore (jmoore@cs.pitt.edu)      03/17/1995
+% Modified : David Noelle (noelle@ucsd.edu)          03/15/1996
+% Modified : Pat Langley (langley@cs.stanford.edu)   01/26/1997
+% Latex2e corrections by Ramin Charles Nakisa        01/28/1997
+% Modified : Tina Eliassi-Rad (eliassi@cs.wisc.edu)  01/31/1998
+% Modified : Trisha Yannuzzi (trisha@ircs.upenn.edu) 12/28/1999
+% Modified : Mary Ellen Foster (M.E.Foster@ed.ac.uk) 12/11/2000
+% Modified : Ken Forbus                              01/23/2004
+% Modified : Eli M. Silk (esilk@pitt.edu)            05/24/2005
+% Modified : Niels Taatgen (taatgen@cmu.edu)         10/24/2006
+% Modified : David Noelle (dnoelle@ucmerced.edu)     11/19/2014
+% Modified : Roger Levy (rplevy@mit.edu)             12/31/2018
+% Modified : Stephanie Denison                       11/29/2025
+% Modified : Dae Houlihan (daeda@mit.edu)            12/01/2025
+
+
+%%% Change "letterpaper" in the following line to "a4paper" if you must.
+
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[anonymize=true]{cogsci} %%% Switch to [anonymize=false] for the final submission
+
+%%% Bibliography %%%
+\usepackage[
+  style=apa,
+  natbib=true,
+  annotation=false,
+]{biblatex}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}%
+  \setlength{\parskip}{0pt}%
+}
+
+$for(bibliography)$
+\addbibresource{$bibliography$}
+$endfor$
+
+\usepackage{float} %%% Roger Levy added this and changed figure/table placement to [H] for conformity to Word template, though floating tables and figures to top is still generally recommended!
+
+% Sometimes it can be useful to turn off hyphenation for purposes such as spell checking of the resulting PDF.
+% \usepackage[none]{hyphenat} %%% Uncomment to turn off hyphenation
+
+\title{$title$}
+
+%%% Format authors using helper functions from authblk package %%%
+\author[1]{\mbox{Author N. One (a1@uni.edu)}}
+\author[2]{\mbox{Author Number Two}}
+\affil[1]{Department of Hypothetical Sciences, University of Illustrations}
+\affil[2]{Department of Example Studies, University of Demonstrations}
+
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+$abstract$
+
+\textbf{Keywords:}
+gender; inequality; cultural evolution; policy making; mathematical modeling
+\end{abstract}
+
+$body$
+
+
+\printbibliography
+
+\end{document}

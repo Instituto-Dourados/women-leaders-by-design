@@ -1,21 +1,66 @@
-project:
-  type: manuscript
+title: "How temporary overrepresentation of women leaders could reduce chauvinism in the workplace"
+author:
 
-manuscript:
-  article: index.qmd
+  - name: Mariana Barreto Alcantara
+    affiliations:
+      - name: Generation of Participation in Democracy
+      - name: University of California, Berkeley
+
+  - name: Gabriel Granato
+    affiliations:
+      - name: Generation of Participation in Democracy
+      - name: University of California, Berkeley
+
+  - name: Laís Albuquerque de Oliveira
+    affiliations:
+      - name: Universidade Federal de Grande Dourados
+      - name: Generation of Participation in Democracy
+
+  - name: Ana Carolina Machado
+    affiliations:
+      - name: University of California, Berkeley
+      - name: Generation of Participation in Democracy
+
+  - name: Izabela Mauricio de Rezende
+    affiliations:
+      - name: Stanford Medicine
+      - name: Generation of Participation in Democracy
+
+  - name: Matthew A. Turner
+    affiliations:
+      - name: Generation of Participation in Democracy
+      - name: Department of Environmental Social Science, Stanford Doerr School of Sustainability
+    corresponding: true
 
 format:
-  html:
-    comments:
-      hypothesis: true
-  docx: default
-  jats: default
 
-  # (other formats)
-  # pdf: default
+  pdf:
+    colorlinks: true
+    template: cogsci-template.tex
+    pdf-engine: pdflatex
+    cite-method: biblatex
+    keep-tex: true
 
-execute:
-  freeze: true
+  html: default
 
+bibliography:
+  - references.bib
 
-
+abstract: |
+  Despite gains in the representation of women in leadership,
+  high-achieving women continue to face numerous obstacles
+  that disincentivize the pursuit of leadership positions.
+  We develop a mathematical model of the cultural coevolution
+  of leadership strategies and chauvinism costs to investigate
+  whether temporary overrepresentation of women in leadership
+  could produce lasting changes in workplace behavior.
+  We hypothesize that milder forms of chauvinism require
+  smaller and shorter departures from proportional gender
+  representation in leadership. We additionally investigate
+  the stability of low-chauvinism populations following the
+  restoration of proportional representation and the
+  conditions under which chauvinism could subsequently
+  invade a population. Empirical deviations from the
+  predictions of the model could inform both present
+  organizational interventions and future research on
+  the cultural evolution of workplace behavior.

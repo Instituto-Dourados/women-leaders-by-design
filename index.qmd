@@ -1,54 +1,3 @@
----
-title: "How temporary overrepresentation of women leaders could reduce chauvinism in the workplace"
-author:
-  - name: Mariana Barreto Alcantara
-    affiliations:
-      - name: Instituto Dourados
-      - name: University of California, Berkeley
-  - name: Gabriel Granato
-    affiliations:
-      - name: Instituto Dourados
-      - name: University of California, Berkeley
-  - name: Laís Albuquerque de Oliveira
-    affiliations:
-      - name: Instituto Dourados
-      - name: Universidade Federal de Grande Dourados
-  - name: Ana Carolina Machado
-    affiliations:
-      - name: Instituto Dourados
-      - name: Universidade Federal de Grande Dourados
-  - name: Izabela Mauricio de Rezende
-    affiliations:
-      - name: Instituto Dourados
-      - name: Stanford Medicine
-  - name: Matthew A. Turner
-    affiliations:
-      - name: Instituto Dourados
-      - name: Department of Environmental Social Science, Stanford Doerr School of Sustainability
-    corresponding: true
-format:
-  pdf:
-    colorlinks: true
-bibliography: references.bib
-abstract: |
-  Despite gains in the representation of women in leadership,
-  high-achieving women continue to face numerous obstacles
-  that disincentivize the pursuit of leadership positions.
-  We develop a mathematical model of the cultural coevolution
-  of leadership strategies and chauvinism costs to investigate
-  whether temporary overrepresentation of women in leadership
-  could produce lasting changes in workplace behavior.
-  We hypothesize that milder forms of chauvinism require
-  smaller and shorter departures from proportional gender
-  representation in leadership. We additionally investigate
-  the stability of low-chauvinism populations following the
-  restoration of proportional representation and the
-  conditions under which chauvinism could subsequently
-  invade a population. Empirical deviations from the
-  predictions of the model could inform both present
-  organizational interventions and future research on
-  the cultural evolution of workplace behavior.
----
 
 # Introduction
 
@@ -61,7 +10,7 @@ abstract: |
    cultural changes.
 
 2. **This work advances our understanding of how leadership strategies evolve culturally, and how we can use that to plan leadership strategies.**
-   For instance, @Turner2023
+   For instance, [@Turner2023]
    Introduce leadership and follower roles as culturally
    transmitted strategies. Discuss how individuals learn
    which roles to occupy through observation of the
@@ -269,11 +218,20 @@ chauvinism, $c$.
 
 For simplicity, we assume that each individual
 bears half of this cost.
-
-| Leadership arrangement | Woman's payoff | Man's payoff |
-|:-----------------------|:--------------:|:------------:|
-| Man leads, woman follows | $1$ | $1$ |
-| Woman leads, man follows | $1-c/2$ | $1-c/2$ |
+```{=latex}
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Leadership arrangement & Woman's payoff & Man's payoff \\
+\midrule
+Man leads, woman follows & \(1\) & \(1\) \\
+Woman leads, man follows & \(1-c/2\) & \(1-c/2\) \\
+\bottomrule
+\end{tabular}
+\end{table}
+```
 
 We assume that chauvinism costs are nonnegative
 but unbounded above:
@@ -1171,10 +1129,20 @@ $$
 
 The model has two rate parameters:
 
-| Parameter | Interpretation |
-|:----------|:---------------|
-| $\gamma$ | Cultural learning rate |
-| $D$ | Diffusion intensity |
+```{=latex}
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{ll}
+\toprule
+Parameter & Interpretation \\
+\midrule
+\(\gamma\) & Cultural learning rate \\
+\(D\) & Diffusion intensity \\
+\bottomrule
+\end{tabular}
+\end{table}
+```
 
 Both parameters have units of inverse
 time, assuming dimensionless payoffs
